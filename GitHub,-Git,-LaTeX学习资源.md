@@ -11,7 +11,7 @@
 
 Git是现在非常流行的版本控制软件，Linux下直接用系统自带的包管理器即可安装`git`。同时也可以安装`gitk`或者其他git的GUI软件，以方便查看git提交历史。
 
-安装完git之后需要配置全部变量：
+安装完git之后需要配置全局变量：
 
 ~~~
 $ git config --global user.name "Your Name"
